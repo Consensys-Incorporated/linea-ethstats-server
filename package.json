@@ -31,7 +31,7 @@
     "primus": "^8.0.9",
     "primus-emit": "^1.0.0",
     "primus-spark-latency": "^0.1.1",
-    "ws": "^6.2.4"
+    "ws": "^6.2.7"
   },
   "repository": {
     "type": "git",
